@@ -1,0 +1,18 @@
+.rulerWrapper {
+  display: flex;
+  flex-shrink: 0;
+  background: #1e293b;
+  border-bottom: 1px solid var(--color-border);
+  overflow: hidden;
+  height: 20px;
+}
+
+.corner {
+  flex-shrink: 0;
+  background: #0f172a;
+  border-right: 1px solid var(--color-border);
+}
+
+.ruler {
+  overflow: hidden;
+}

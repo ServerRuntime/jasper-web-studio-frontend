@@ -1,0 +1,165 @@
+.panel {
+  background: var(--color-bg-dark);
+  border-left: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.header {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  background: var(--color-bg-panel);
+}
+
+.headerTitle {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.headerType {
+  font-size: 9px;
+  color: var(--color-accent);
+  background: rgba(59,130,246,0.1);
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.sections {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.section {
+  border-bottom: 1px solid var(--color-border);
+  padding: 6px 8px;
+}
+
+.sectionTitle {
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+
+.propRow {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+  gap: 6px;
+}
+
+.propLabel {
+  font-size: 9px;
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+  width: 70px;
+  text-align: right;
+}
+
+.propControl {
+  flex: 1;
+  min-width: 0;
+}
+
+.propControl input[type="text"],
+.propControl input[type="number"],
+.propControl select,
+.propControl textarea {
+  width: 100%;
+  font-size: 10px;
+  padding: 3px 6px;
+}
+
+.propControl input[type="color"] {
+  width: 100%;
+  height: 24px;
+  padding: 1px;
+  cursor: pointer;
+}
+
+.exprInput {
+  font-family: monospace !important;
+  color: #60a5fa !important;
+}
+
+.textArea {
+  resize: vertical;
+  min-height: 40px;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 6px;
+}
+
+.toggleRow {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 10px;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+
+.toggle input { cursor: pointer; width: auto; }
+
+.deleteBtn {
+  width: 100%;
+  padding: 6px;
+  background: transparent;
+  border: 1px solid var(--color-danger);
+  color: var(--color-danger);
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.deleteBtn:hover {
+  background: rgba(239,68,68,0.1);
+}
+
+/* Empty state */
+.empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  gap: 8px;
+  height: 100%;
+}
+
+.emptyIcon { font-size: 28px; }
+
+.emptyText {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.emptyHint {
+  font-size: 10px;
+  color: var(--color-text-muted);
+  text-align: center;
+  line-height: 1.5;
+}

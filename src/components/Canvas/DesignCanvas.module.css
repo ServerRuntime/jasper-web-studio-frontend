@@ -1,0 +1,122 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  flex: 1;
+}
+
+.canvasOuter {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.canvasArea {
+  flex: 1;
+  background: var(--color-canvas-bg);
+  overflow: auto;
+  padding: 20px 0 40px 0;
+  cursor: default;
+}
+
+.canvasInner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 0 auto;
+  background: transparent;
+}
+
+/* Grid overlay */
+.gridOverlay {
+  position: absolute;
+  top: 0;
+  left: 80px;
+  bottom: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(148,163,184,0.15) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148,163,184,0.15) 1px, transparent 1px);
+  z-index: 0;
+}
+
+/* Band satırı */
+.bandWrapper {
+  display: flex;
+  align-items: stretch;
+  position: relative;
+}
+
+.bandLabel {
+  width: 80px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 8px;
+  font-size: 9px;
+  font-weight: 600;
+  color: #64748b;
+  text-align: right;
+  user-select: none;
+  background: transparent;
+  letter-spacing: -0.01em;
+}
+
+.band {
+  position: relative;
+  border-bottom: 1px dashed #94a3b8;
+  border-left: 3px solid #cbd5e1;
+  min-height: 10px;
+  overflow: visible;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.band.dragOver {
+  border-left-color: var(--color-accent);
+  outline: 1px dashed var(--color-accent);
+}
+
+/* Band resize handle */
+.bandResizeHandle {
+  width: 100%;
+  height: 5px;
+  background: transparent;
+  cursor: ns-resize;
+  position: relative;
+  transition: background 0.15s;
+  flex-shrink: 0;
+}
+
+.bandResizeHandle::after {
+  content: '';
+  position: absolute;
+  left: 80px;
+  right: 0;
+  top: 1px;
+  height: 3px;
+  background: transparent;
+  border-radius: 2px;
+  transition: background 0.15s;
+}
+
+.bandResizeHandle:hover::after {
+  background: var(--color-accent);
+}
+
+/* Band height label (resize sırasında) */
+.bandHeightLabel {
+  position: absolute;
+  right: -50px;
+  bottom: 2px;
+  font-size: 9px;
+  color: var(--color-accent);
+  background: var(--color-bg-panel);
+  padding: 1px 4px;
+  border-radius: 3px;
+  border: 1px solid var(--color-accent);
+  pointer-events: none;
+  white-space: nowrap;
+}

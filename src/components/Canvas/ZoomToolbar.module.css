@@ -1,0 +1,78 @@
+.toolbar {
+  height: 32px;
+  background: var(--color-bg-panel);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 10px;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.btn {
+  height: 22px;
+  padding: 0 8px;
+  font-size: 10px;
+  font-weight: 600;
+  background: transparent;
+  color: var(--color-text-muted);
+  border: 1px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.12s;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  background: var(--color-bg-hover);
+  color: var(--color-text-primary);
+}
+
+.btn.active {
+  background: rgba(59,130,246,0.15);
+  color: var(--color-accent);
+  border-color: rgba(59,130,246,0.3);
+}
+
+.zoomLabel {
+  height: 22px;
+  min-width: 44px;
+  padding: 0 6px;
+  font-size: 10px;
+  font-weight: 700;
+  background: var(--color-bg-dark);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.select {
+  height: 22px;
+  font-size: 9px;
+  padding: 0 4px;
+  border-radius: 4px;
+  min-width: 44px;
+}
+
+.sep {
+  width: 1px;
+  height: 16px;
+  background: var(--color-border);
+  margin: 0 3px;
+}
+
+.hint {
+  font-size: 9px;
+  color: var(--color-text-muted);
+  margin-left: auto;
+  white-space: nowrap;
+}

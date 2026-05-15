@@ -1,0 +1,222 @@
+.panel {
+  background: var(--color-bg-dark);
+  border-right: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  user-select: none;
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.tab {
+  flex: 1;
+  padding: 8px 4px;
+  font-size: 10px;
+  font-weight: 600;
+  background: transparent;
+  color: var(--color-text-muted);
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.tab.active {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+  background: rgba(59,130,246,0.05);
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 6px;
+}
+
+/* Element Palette */
+.palette {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+
+.paletteItem {
+  background: var(--color-bg-panel);
+  border: 1px solid var(--color-border);
+  border-radius: 5px;
+  padding: 6px 5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: grab;
+  font-size: 10px;
+  color: var(--color-text-secondary);
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.paletteItem:hover {
+  border-color: var(--color-accent);
+  color: var(--color-text-primary);
+}
+
+.paletteItem:active { cursor: grabbing; }
+
+.paletteIcon { font-size: 13px; flex-shrink: 0; }
+.paletteLabel { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* FPV Panel */
+.fpv {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.fpvTabs {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 6px;
+}
+
+.fpvTab {
+  flex: 1;
+  padding: 4px 2px;
+  font-size: 9px;
+  font-weight: 600;
+  background: var(--color-bg-panel);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.fpvTab.fpvActive {
+  background: var(--color-accent);
+  color: #fff;
+  border-color: var(--color-accent-hover);
+}
+
+.fpvList {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 6px;
+}
+
+.fpvItem {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 6px;
+  border-radius: 4px;
+  cursor: grab;
+  background: var(--color-bg-panel);
+  border: 1px solid transparent;
+  transition: border-color 0.1s;
+}
+
+.fpvItem:hover {
+  border-color: var(--color-border-light);
+}
+
+.fpvDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dotField { background: #3b82f6; }
+.dotParam { background: #f59e0b; }
+.dotVar   { background: #22c55e; }
+
+.fpvName {
+  flex: 1;
+  font-size: 10px;
+  color: var(--color-text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fpvType {
+  font-size: 9px;
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+.fpvDelete {
+  font-size: 9px;
+  color: var(--color-text-muted);
+  background: transparent;
+  padding: 0 2px;
+  opacity: 0;
+  transition: opacity 0.1s;
+}
+
+.fpvItem:hover .fpvDelete { opacity: 1; }
+.fpvDelete:hover { color: var(--color-danger); }
+
+/* Add form */
+.fpvForm {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--color-bg-panel);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.fpvForm input, .fpvForm select {
+  width: 100%;
+  font-size: 10px;
+}
+
+.fpvFormBtns {
+  display: flex;
+  gap: 4px;
+}
+
+.fpvSave {
+  flex: 1;
+  padding: 4px;
+  background: var(--color-accent);
+  color: #fff;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.fpvCancel {
+  flex: 1;
+  padding: 4px;
+  background: var(--color-border);
+  color: var(--color-text-secondary);
+  border-radius: 4px;
+  font-size: 10px;
+}
+
+.fpvAddBtn {
+  width: 100%;
+  padding: 6px;
+  background: transparent;
+  border: 1px dashed var(--color-border-light);
+  color: var(--color-text-muted);
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.fpvAddBtn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
